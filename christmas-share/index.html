@@ -5375,10 +5375,10 @@ window.GalaxyExperience = GalaxyExperience;
     document.documentElement.classList.toggle('lighting-tree', !note);
     const { to, wish, from } = gift.fields;
     const isExample = contents === example;
-    $('to').textContent = isExample ? exampleTitle : to ? '致 ' + to : '送给你';
+    $('to').textContent = isExample ? exampleTitle : to ? '致 ' + to : 'To 天一宝宝';
     $('wish').textContent = note || wish;
     $('from').textContent = from ? '— ' + from : '';
-    document.title = isExample ? exampleTitle : to ? '送给' + to + '的圣诞树' : '送给你的圣诞树';
+    document.title = isExample ? exampleTitle : to ? '送给' + to + '的圣诞树' : 'To 天一宝宝的圣诞树';
     $('reader-controls').hidden = false;
     window.giftTree = viewer;
   }
@@ -5541,6 +5541,7 @@ window.GalaxyExperience = GalaxyExperience;
 })();
 </script>
 </body></html>
+
 
 
 
